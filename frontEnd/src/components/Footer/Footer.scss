@@ -1,0 +1,14 @@
+@use "../../styles/variables" as *;
+
+.footer {
+  background: $color-texto;
+  color: $color-blanco;
+  text-align: center;
+  padding: $espacio-l $espacio-m;
+
+  &__nota {
+    margin-top: $espacio-xs;
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+}

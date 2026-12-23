@@ -1,0 +1,83 @@
+@use "variables" as *;
+
+.formulario {
+  max-width: 440px;
+  margin: $espacio-l auto;
+  background: $color-blanco;
+  padding: $espacio-l;
+  border-radius: $radio;
+  box-shadow: $sombra;
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-m;
+
+  h1 {
+    margin-bottom: 0;
+  }
+
+  &__subtitulo {
+    color: $color-texto-suave;
+  }
+
+  &__campo {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-xs;
+
+    label {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 0.7rem $espacio-m;
+      border: 1px solid $color-borde;
+      border-radius: $radio;
+      font-size: 1rem;
+      font-family: inherit;
+
+      &:focus {
+        outline: 2px solid $color-primario;
+        border-color: transparent;
+      }
+    }
+  }
+
+  &__error {
+    background: #fef2f2;
+    color: $color-error;
+    padding: $espacio-s $espacio-m;
+    border-radius: $radio;
+    font-size: 0.9rem;
+  }
+
+  &__demo {
+    background: #f0fdfa;
+    color: $color-primario-oscuro;
+    padding: $espacio-s $espacio-m;
+    border-radius: $radio;
+    font-size: 0.85rem;
+  }
+
+  &__pie {
+    text-align: center;
+    color: $color-texto-suave;
+
+    a {
+      color: $color-primario;
+      font-weight: 600;
+    }
+  }
+
+  .boton {
+    width: 100%;
+    padding: 0.8rem;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}

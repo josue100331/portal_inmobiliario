@@ -1,0 +1,75 @@
+@use "../../styles/variables" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: $color-blanco;
+  border-bottom: 1px solid $color-borde;
+
+  &__contenedor {
+    max-width: $ancho-maximo;
+    margin: 0 auto;
+    padding: $espacio-s $espacio-m;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $espacio-m;
+  }
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: $color-texto;
+
+    span {
+      color: $color-primario;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $espacio-m;
+
+    a:not(.boton) {
+      color: $color-texto-suave;
+      font-weight: 500;
+
+      &:hover,
+      &.active {
+        color: $color-primario;
+      }
+    }
+  }
+
+  &__saludo {
+    color: $color-texto;
+    font-weight: 600;
+  }
+
+  &__salir {
+    background: none;
+    border: none;
+    color: $color-texto-suave;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-error;
+    }
+  }
+
+  @media (max-width: $movil) {
+    &__contenedor {
+      flex-direction: column;
+    }
+
+    &__nav {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: $espacio-s;
+    }
+  }
+}
