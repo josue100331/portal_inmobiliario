@@ -1,0 +1,65 @@
+@use "../../styles/variables" as *;
+
+.form-inmueble {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-l;
+
+  fieldset {
+    border: none;
+    background: $color-blanco;
+    border-radius: $radio;
+    box-shadow: $sombra;
+    padding: $espacio-l;
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-m;
+  }
+
+  legend {
+    float: left;
+    width: 100%;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: $espacio-s;
+  }
+
+  &__fila {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: $espacio-m;
+  }
+
+  &__check {
+    display: flex;
+    align-items: center;
+    gap: $espacio-s;
+    font-weight: 600;
+    cursor: pointer;
+
+    input {
+      width: 18px;
+      height: 18px;
+      accent-color: $color-primario;
+    }
+  }
+
+  &__vista-previa {
+    max-height: 280px;
+    width: auto;
+    border-radius: $radio;
+    object-fit: cover;
+  }
+
+  > .boton {
+    padding: 0.9rem;
+    font-size: 1.1rem;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}

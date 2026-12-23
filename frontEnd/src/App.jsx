@@ -7,6 +7,7 @@ import Login from "./pages/Login/Login";
 import Registro from "./pages/Registro/Registro";
 import Publicar from "./pages/Publicar/Publicar";
 import MiPanel from "./pages/MiPanel/MiPanel";
+import EditarInmueble from "./pages/EditarInmueble/EditarInmueble";
 import NoEncontrada from "./pages/NoEncontrada/NoEncontrada";
 
 function App() {
@@ -22,6 +23,14 @@ function App() {
           element={
             <RutaProtegida>
               <Publicar />
+            </RutaProtegida>
+          }
+        />
+        <Route
+          path="editar/:id"
+          element={
+            <RutaProtegida>
+              <EditarInmueble />
             </RutaProtegida>
           }
         />

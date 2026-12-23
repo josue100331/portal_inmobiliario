@@ -37,6 +37,7 @@
       border-radius: $radio;
       font-size: 1rem;
       font-family: inherit;
+      background: $color-blanco;
 
       &:focus {
         outline: 2px solid $color-primario;
@@ -79,5 +80,15 @@
       opacity: 0.6;
       cursor: not-allowed;
     }
+  }
+}
+
+.pagina-formulario {
+  max-width: 820px;
+  margin: 0 auto;
+
+  &__subtitulo {
+    color: $color-texto-suave;
+    margin-bottom: $espacio-l;
   }
 }

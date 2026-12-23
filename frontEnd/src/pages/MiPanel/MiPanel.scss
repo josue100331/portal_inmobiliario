@@ -1,0 +1,167 @@
+@use "../../styles/variables" as *;
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-l;
+
+  &__cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $espacio-m;
+    flex-wrap: wrap;
+
+    h1 {
+      margin-bottom: 0;
+    }
+
+    p {
+      color: $color-texto-suave;
+    }
+  }
+
+  &__pestanas {
+    display: flex;
+    gap: $espacio-s;
+    border-bottom: 2px solid $color-borde;
+
+    button {
+      background: none;
+      border: none;
+      padding: $espacio-s $espacio-m;
+      font-size: 1rem;
+      font-weight: 600;
+      color: $color-texto-suave;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+
+      &.activo {
+        color: $color-primario;
+        border-bottom-color: $color-primario;
+      }
+    }
+  }
+
+  &__lista {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-m;
+  }
+
+  &__vacio {
+    text-align: center;
+    padding: $espacio-xl;
+    background: $color-blanco;
+    border-radius: $radio;
+    color: $color-texto-suave;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $espacio-m;
+  }
+
+  &__anuncio {
+    display: grid;
+    grid-template-columns: 140px 1fr auto;
+    gap: $espacio-m;
+    align-items: center;
+    background: $color-blanco;
+    border-radius: $radio;
+    box-shadow: $sombra;
+    padding: $espacio-s;
+
+    img {
+      width: 140px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: calc($radio - 4px);
+    }
+  }
+
+  &__anuncio-info {
+    display: flex;
+    flex-direction: column;
+
+    strong {
+      font-size: 1.2rem;
+    }
+
+    small {
+      color: $color-texto-suave;
+    }
+  }
+
+  &__anuncio-acciones {
+    display: flex;
+    gap: $espacio-s;
+    padding-right: $espacio-s;
+
+    .boton {
+      padding: 0.4rem 0.9rem;
+      font-size: 0.9rem;
+    }
+  }
+
+  &__mensaje {
+    background: $color-blanco;
+    border-radius: $radio;
+    box-shadow: $sombra;
+    padding: $espacio-m $espacio-l;
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-s;
+  }
+
+  &__mensaje-cabecera {
+    display: flex;
+    justify-content: space-between;
+
+    small {
+      color: $color-texto-suave;
+    }
+  }
+
+  &__mensaje-sobre {
+    font-size: 0.9rem;
+    color: $color-texto-suave;
+
+    a {
+      color: $color-primario;
+      font-weight: 600;
+    }
+  }
+
+  &__mensaje-texto {
+    background: $color-fondo;
+    padding: $espacio-s $espacio-m;
+    border-radius: $radio;
+  }
+
+  &__mensaje-contacto {
+    display: flex;
+    gap: $espacio-l;
+    flex-wrap: wrap;
+
+    a {
+      color: $color-primario;
+      font-weight: 600;
+    }
+  }
+
+  @media (max-width: $movil) {
+    &__anuncio {
+      grid-template-columns: 1fr;
+
+      img {
+        width: 100%;
+        height: 180px;
+      }
+    }
+
+    &__anuncio-acciones {
+      padding: 0 0 $espacio-s;
+    }
+  }
+}
