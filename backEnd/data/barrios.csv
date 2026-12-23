@@ -1,0 +1,26 @@
+idBarrio,nombre,distrito,ciudad,latitud,longitud
+B01,Recoletos,Salamanca,Madrid,40.4239,-3.688
+B02,Goya,Salamanca,Madrid,40.4246,-3.676
+B03,Castellana,Salamanca,Madrid,40.433,-3.685
+B04,Trafalgar,Chamberí,Madrid,40.434,-3.703
+B05,Almagro,Chamberí,Madrid,40.432,-3.693
+B06,Malasaña,Centro,Madrid,40.426,-3.705
+B07,Chueca,Centro,Madrid,40.423,-3.697
+B08,Lavapiés,Centro,Madrid,40.409,-3.701
+B09,Ibiza,Retiro,Madrid,40.418,-3.673
+B10,Delicias,Arganzuela,Madrid,40.399,-3.693
+B11,Hispanoamérica,Chamartín,Madrid,40.456,-3.677
+B12,Cuatro Caminos,Tetuán,Madrid,40.447,-3.704
+B13,Argüelles,Moncloa-Aravaca,Madrid,40.43,-3.717
+B14,Vista Alegre,Carabanchel,Madrid,40.388,-3.738
+B15,Numancia,Puente de Vallecas,Madrid,40.396,-3.663
+B16,Dreta de l'Eixample,Eixample,Barcelona,41.394,2.166
+B17,Antiga Esquerra de l'Eixample,Eixample,Barcelona,41.387,2.156
+B18,Vila de Gràcia,Gràcia,Barcelona,41.403,2.157
+B19,El Born,Ciutat Vella,Barcelona,41.385,2.182
+B20,Barri Gòtic,Ciutat Vella,Barcelona,41.383,2.177
+B21,Poblenou,Sant Martí,Barcelona,41.403,2.201
+B22,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Barcelona,41.397,2.141
+B23,Sants,Sants-Montjuïc,Barcelona,41.375,2.135
+B24,Les Corts,Les Corts,Barcelona,41.385,2.13
+B25,Sagrada Família,Eixample,Barcelona,41.404,2.174

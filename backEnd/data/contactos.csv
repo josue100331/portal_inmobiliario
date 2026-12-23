@@ -1,0 +1,51 @@
+idContacto,idInmueble,idInteresado,mensaje,fecha
+C001,I010,U07,Buenas. ¿El precio es negociable?,2026-11-01
+C002,I062,U01,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-11-02
+C003,I032,U15,Hola. ¿Tiene plaza de garaje o trastero?,2026-11-06
+C004,I021,U17,Hola. ¿Tiene plaza de garaje o trastero?,2026-11-08
+C005,I019,U07,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-11-08
+C006,I093,U05,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-11-08
+C007,I042,U20,¿Se admiten mascotas? Tengo un perro pequeño.,2026-11-09
+C008,I015,U03,¿Se admiten mascotas? Tengo un perro pequeño.,2026-11-09
+C009,I033,U16,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-11-10
+C010,I009,U04,¿Se admiten mascotas? Tengo un perro pequeño.,2026-11-11
+C011,I005,U03,Buenas. ¿El precio es negociable?,2026-11-11
+C012,I020,U19,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-11-12
+C013,I045,U16,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-11-13
+C014,I041,U09,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-11-14
+C015,I057,U06,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-11-15
+C016,I069,U20,Buenas. ¿El precio es negociable?,2026-11-19
+C017,I067,U19,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-11-19
+C018,I025,U15,Buenas. ¿El precio es negociable?,2026-11-21
+C019,I054,U03,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-11-22
+C020,I036,U09,Hola. ¿Aceptaría una visita el sábado por la mañana?,2026-11-22
+C021,I031,U19,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-11-24
+C022,I084,U07,Me encaja lo que busco. ¿Los gastos de comunidad están incluidos?,2026-11-26
+C023,I019,U14,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-11-28
+C024,I094,U07,Hola. ¿Aceptaría una visita el sábado por la mañana?,2026-11-29
+C025,I082,U16,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-12-01
+C026,I061,U14,Hola. ¿Tiene plaza de garaje o trastero?,2026-12-02
+C027,I096,U07,Buenas. ¿El precio es negociable?,2026-12-02
+C028,I045,U18,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-12-05
+C029,I042,U07,Buenas. ¿El precio es negociable?,2026-12-06
+C030,I080,U18,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-12-07
+C031,I016,U05,¿Se admiten mascotas? Tengo un perro pequeño.,2026-12-07
+C032,I054,U07,¿Se admiten mascotas? Tengo un perro pequeño.,2026-12-08
+C033,I094,U18,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-12-09
+C034,I057,U16,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-12-10
+C035,I001,U08,Hola. ¿Aceptaría una visita el sábado por la mañana?,2026-12-10
+C036,I019,U14,Buenas. ¿El precio es negociable?,2026-12-11
+C037,I043,U10,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-12-12
+C038,I088,U10,Me encaja lo que busco. ¿Los gastos de comunidad están incluidos?,2026-12-12
+C039,I072,U07,Hola. ¿Tiene plaza de garaje o trastero?,2026-12-12
+C040,I055,U06,Hola. ¿Aceptaría una visita el sábado por la mañana?,2026-12-13
+C041,I050,U12,Hola. ¿Tiene plaza de garaje o trastero?,2026-12-13
+C042,I033,U17,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-12-14
+C043,I055,U13,Me encaja lo que busco. ¿Los gastos de comunidad están incluidos?,2026-12-14
+C044,I056,U15,¿Se admiten mascotas? Tengo un perro pequeño.,2026-12-15
+C045,I010,U13,Hola. Estoy buscando en esta zona y me gustaría verlo cuanto antes.,2026-12-15
+C046,I088,U19,¿Se admiten mascotas? Tengo un perro pequeño.,2026-12-16
+C047,I075,U19,Buenas tardes. ¿Sigue disponible? Me gustaría más información.,2026-12-16
+C048,I002,U03,¿Se admiten mascotas? Tengo un perro pequeño.,2026-12-16
+C049,I088,U20,Hola. Me interesa mucho el inmueble. ¿Podría visitarlo esta semana?,2026-12-17
+C050,I006,U10,Hola. ¿Tiene plaza de garaje o trastero?,2026-12-17
