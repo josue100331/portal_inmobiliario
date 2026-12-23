@@ -1,9 +1,10 @@
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { api } from "../../services/api";
 import Filtros from "../../components/Filtros/Filtros";
 import { FILTROS_INICIALES } from "../../utils/filtros";
 import TarjetaInmueble from "../../components/TarjetaInmueble/TarjetaInmueble";
 import Mapa from "../../components/Mapa/Mapa";
+import BannerColaborador from "../../components/BannerColaborador/BannerColaborador";
 import "./Inicio.scss";
 
 const crearQuery = (filtros) => {
@@ -96,8 +97,11 @@ function Inicio() {
         <Mapa inmuebles={inmuebles} />
       ) : (
         <div className="inicio__grid">
-          {inmuebles.map((inmueble) => (
-            <TarjetaInmueble key={inmueble._id} inmueble={inmueble} />
+          {inmuebles.map((inmueble, indice) => (
+            <Fragment key={inmueble._id}>
+              <TarjetaInmueble inmueble={inmueble} />
+              {(indice + 1) % 9 === 0 && <BannerColaborador posicion={Math.floor(indice / 9)} horizontal />}
+            </Fragment>
           ))}
         </div>
       )}

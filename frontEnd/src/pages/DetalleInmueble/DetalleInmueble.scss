@@ -115,6 +115,9 @@
   &__lateral {
     position: sticky;
     top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-m;
   }
 
   @media (max-width: 900px) {

@@ -1,0 +1,54 @@
+@use "../../styles/variables" as *;
+
+.banner {
+  background: #fffbeb;
+  border: 1px dashed $color-acento;
+  border-radius: $radio;
+  padding: $espacio-m;
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-s;
+
+  &__etiqueta {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #b45309;
+  }
+
+  &__cuerpo {
+    display: flex;
+    gap: $espacio-m;
+    align-items: flex-start;
+
+    p {
+      color: $color-texto-suave;
+      font-size: 0.9rem;
+    }
+  }
+
+  &__icono {
+    font-size: 2rem;
+    line-height: 1;
+  }
+
+  &__anunciate {
+    font-size: 0.8rem;
+    color: #b45309;
+    font-weight: 600;
+    align-self: flex-end;
+  }
+
+  &--horizontal {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    .banner__anunciate {
+      align-self: center;
+    }
+  }
+}

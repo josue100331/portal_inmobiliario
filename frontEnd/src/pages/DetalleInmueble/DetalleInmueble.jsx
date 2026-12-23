@@ -4,6 +4,7 @@ import { api } from "../../services/api";
 import { formatearPrecio } from "../../utils/formato";
 import Mapa from "../../components/Mapa/Mapa";
 import FormularioContacto from "../../components/FormularioContacto/FormularioContacto";
+import BannerColaborador from "../../components/BannerColaborador/BannerColaborador";
 import sinFoto from "../../assets/sin-foto.svg";
 import "./DetalleInmueble.scss";
 
@@ -122,6 +123,7 @@ function DetalleInmueble() {
 
         <aside className="detalle__lateral">
           <FormularioContacto inmueble={inmueble} propietario={propietario} />
+          <BannerColaborador posicion={operacion === "venta" ? 0 : 1} />
         </aside>
       </div>
     </article>
