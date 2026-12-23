@@ -1,0 +1,100 @@
+@use "../../styles/variables" as *;
+
+.contacto {
+  background: $color-blanco;
+  border-radius: $radio;
+  box-shadow: $sombra;
+  padding: $espacio-l;
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-m;
+
+  &__propietario {
+    display: flex;
+    align-items: center;
+    gap: $espacio-m;
+
+    div:last-child {
+      display: flex;
+      flex-direction: column;
+
+      span {
+        font-size: 0.8rem;
+        color: $color-texto-suave;
+      }
+    }
+  }
+
+  &__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: $color-primario;
+    color: $color-blanco;
+    display: grid;
+    place-items: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+
+  &__ahorro {
+    background: #f0fdfa;
+    color: $color-primario-oscuro;
+    padding: $espacio-s $espacio-m;
+    border-radius: $radio;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  &__telefono {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: $color-texto;
+  }
+
+  &__formulario {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-s;
+
+    label {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    textarea {
+      padding: $espacio-s $espacio-m;
+      border: 1px solid $color-borde;
+      border-radius: $radio;
+      font-family: inherit;
+      font-size: 0.95rem;
+      resize: vertical;
+
+      &:focus {
+        outline: 2px solid $color-primario;
+        border-color: transparent;
+      }
+    }
+
+    .boton {
+      width: 100%;
+      padding: 0.8rem;
+
+      &:disabled {
+        opacity: 0.6;
+      }
+    }
+  }
+
+  &__aviso {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-s;
+    color: $color-texto-suave;
+    text-align: center;
+
+    .boton {
+      width: 100%;
+    }
+  }
+}

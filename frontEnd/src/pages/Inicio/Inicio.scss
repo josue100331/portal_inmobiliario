@@ -31,6 +31,35 @@
     font-weight: 600;
   }
 
+  &__acciones {
+    display: flex;
+    align-items: center;
+    gap: $espacio-m;
+  }
+
+  &__vistas {
+    display: flex;
+    background: $color-blanco;
+    border: 1px solid $color-borde;
+    border-radius: $radio;
+    overflow: hidden;
+
+    button {
+      background: none;
+      border: none;
+      padding: $espacio-s $espacio-m;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: $color-texto-suave;
+      cursor: pointer;
+
+      &.activo {
+        background: $color-primario;
+        color: $color-blanco;
+      }
+    }
+  }
+
   &__limpiar {
     background: none;
     border: none;

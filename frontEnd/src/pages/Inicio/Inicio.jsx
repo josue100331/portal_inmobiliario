@@ -3,6 +3,7 @@ import { api } from "../../services/api";
 import Filtros from "../../components/Filtros/Filtros";
 import { FILTROS_INICIALES } from "../../utils/filtros";
 import TarjetaInmueble from "../../components/TarjetaInmueble/TarjetaInmueble";
+import Mapa from "../../components/Mapa/Mapa";
 import "./Inicio.scss";
 
 const crearQuery = (filtros) => {
@@ -21,6 +22,7 @@ function Inicio() {
   const [inmuebles, setInmuebles] = useState([]);
   const [cargando, setCargando] = useState(true);
   const [error, setError] = useState("");
+  const [vista, setVista] = useState("lista");
 
   useEffect(() => {
     let activo = true;
@@ -64,11 +66,24 @@ function Inicio() {
             ? "Buscando inmuebles..."
             : `${inmuebles.length} ${inmuebles.length === 1 ? "inmueble" : "inmuebles"}`}
         </p>
-        {hayFiltros && (
-          <button className="inicio__limpiar" onClick={() => cambiarFiltros(FILTROS_INICIALES)}>
-            Quitar filtros
-          </button>
-        )}
+        <div className="inicio__acciones">
+          {hayFiltros && (
+            <button className="inicio__limpiar" onClick={() => cambiarFiltros(FILTROS_INICIALES)}>
+              Quitar filtros
+            </button>
+          )}
+          <div className="inicio__vistas">
+            <button
+              className={vista === "lista" ? "activo" : ""}
+              onClick={() => setVista("lista")}
+            >
+              Lista
+            </button>
+            <button className={vista === "mapa" ? "activo" : ""} onClick={() => setVista("mapa")}>
+              Mapa
+            </button>
+          </div>
+        </div>
       </div>
 
       {error && <p className="inicio__mensaje inicio__mensaje--error">{error}</p>}
@@ -77,11 +92,15 @@ function Inicio() {
         <p className="inicio__mensaje">No hay inmuebles con estos filtros. Prueba a cambiarlos.</p>
       )}
 
-      <div className="inicio__grid">
-        {inmuebles.map((inmueble) => (
-          <TarjetaInmueble key={inmueble._id} inmueble={inmueble} />
-        ))}
-      </div>
+      {vista === "mapa" ? (
+        <Mapa inmuebles={inmuebles} />
+      ) : (
+        <div className="inicio__grid">
+          {inmuebles.map((inmueble) => (
+            <TarjetaInmueble key={inmueble._id} inmueble={inmueble} />
+          ))}
+        </div>
+      )}
     </section>
   );
 }
