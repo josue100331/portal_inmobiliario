@@ -1,0 +1,31 @@
+@use "../../styles/variables" as *;
+
+.filtros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: $espacio-s;
+  background: $color-blanco;
+  padding: $espacio-m;
+  border-radius: $radio;
+  box-shadow: $sombra;
+
+  select,
+  input {
+    padding: 0.7rem $espacio-m;
+    border: 1px solid $color-borde;
+    border-radius: $radio;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background: $color-blanco;
+
+    &:focus {
+      outline: 2px solid $color-primario;
+      border-color: transparent;
+    }
+
+    &:disabled {
+      background: $color-fondo;
+      color: $color-texto-suave;
+    }
+  }
+}

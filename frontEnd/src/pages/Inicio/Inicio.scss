@@ -1,0 +1,68 @@
+@use "../../styles/variables" as *;
+
+.inicio {
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-l;
+
+  &__hero {
+    background: linear-gradient(135deg, $color-primario, $color-primario-oscuro);
+    color: $color-blanco;
+    padding: $espacio-xl $espacio-l;
+    border-radius: $radio;
+    text-align: center;
+
+    h1 {
+      font-size: 2.2rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+  }
+
+  &__cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: -$espacio-m;
+    color: $color-texto-suave;
+    font-weight: 600;
+  }
+
+  &__limpiar {
+    background: none;
+    border: none;
+    color: $color-primario;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  &__mensaje {
+    text-align: center;
+    color: $color-texto-suave;
+    padding: $espacio-l;
+
+    &--error {
+      color: $color-error;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: $espacio-l;
+  }
+
+  @media (max-width: $movil) {
+    &__hero {
+      padding: $espacio-l $espacio-m;
+
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  }
+}

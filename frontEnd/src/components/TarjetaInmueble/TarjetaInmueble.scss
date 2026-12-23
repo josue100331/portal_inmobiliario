@@ -1,0 +1,81 @@
+@use "../../styles/variables" as *;
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  background: $color-blanco;
+  border-radius: $radio;
+  overflow: hidden;
+  box-shadow: $sombra;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  }
+
+  &__imagen {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: $color-borde;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__etiqueta {
+    position: absolute;
+    top: $espacio-s;
+    left: $espacio-s;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: $color-blanco;
+
+    &--venta {
+      background: $color-primario;
+    }
+
+    &--alquiler {
+      background: $color-acento;
+    }
+  }
+
+  &__info {
+    padding: $espacio-m;
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-xs;
+  }
+
+  &__precio {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: $color-texto;
+  }
+
+  &__titulo {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  &__zona {
+    color: $color-texto-suave;
+    font-size: 0.9rem;
+  }
+
+  &__datos {
+    list-style: none;
+    display: flex;
+    gap: $espacio-m;
+    margin-top: $espacio-s;
+    padding-top: $espacio-s;
+    border-top: 1px solid $color-borde;
+    color: $color-texto-suave;
+    font-size: 0.9rem;
+  }
+}

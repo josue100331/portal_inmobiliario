@@ -1,7 +1,87 @@
+import { useEffect, useState } from "react";
+import { api } from "../../services/api";
+import Filtros from "../../components/Filtros/Filtros";
+import { FILTROS_INICIALES } from "../../utils/filtros";
+import TarjetaInmueble from "../../components/TarjetaInmueble/TarjetaInmueble";
+import "./Inicio.scss";
+
+const crearQuery = (filtros) => {
+  const params = new URLSearchParams();
+
+  Object.entries(filtros).forEach(([clave, valor]) => {
+    if (valor !== "") params.append(clave, valor);
+  });
+
+  const query = params.toString();
+  return query ? `?${query}` : "";
+};
+
 function Inicio() {
+  const [filtros, setFiltros] = useState(FILTROS_INICIALES);
+  const [inmuebles, setInmuebles] = useState([]);
+  const [cargando, setCargando] = useState(true);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    let activo = true;
+
+    api(`/inmuebles${crearQuery(filtros)}`)
+      .then((datos) => {
+        if (activo) setInmuebles(datos);
+      })
+      .catch((err) => {
+        if (activo) setError(err.message);
+      })
+      .finally(() => {
+        if (activo) setCargando(false);
+      });
+
+    return () => {
+      activo = false;
+    };
+  }, [filtros]);
+
+  const cambiarFiltros = (nuevosFiltros) => {
+    setCargando(true);
+    setError("");
+    setFiltros(nuevosFiltros);
+  };
+
+  const hayFiltros = Object.values(filtros).some((valor) => valor !== "");
+
   return (
-    <section>
-      <h1>Inmuebles de particulares</h1>
+    <section className="inicio">
+      <div className="inicio__hero">
+        <h1>Compra, vende y alquila entre particulares</h1>
+        <p>Sin agencias y sin comisiones. Habla directamente con el propietario.</p>
+      </div>
+
+      <Filtros filtros={filtros} setFiltros={cambiarFiltros} />
+
+      <div className="inicio__cabecera">
+        <p>
+          {cargando
+            ? "Buscando inmuebles..."
+            : `${inmuebles.length} ${inmuebles.length === 1 ? "inmueble" : "inmuebles"}`}
+        </p>
+        {hayFiltros && (
+          <button className="inicio__limpiar" onClick={() => cambiarFiltros(FILTROS_INICIALES)}>
+            Quitar filtros
+          </button>
+        )}
+      </div>
+
+      {error && <p className="inicio__mensaje inicio__mensaje--error">{error}</p>}
+
+      {!cargando && !error && inmuebles.length === 0 && (
+        <p className="inicio__mensaje">No hay inmuebles con estos filtros. Prueba a cambiarlos.</p>
+      )}
+
+      <div className="inicio__grid">
+        {inmuebles.map((inmueble) => (
+          <TarjetaInmueble key={inmueble._id} inmueble={inmueble} />
+        ))}
+      </div>
     </section>
   );
 }
