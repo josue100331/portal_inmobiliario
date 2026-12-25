@@ -7,6 +7,7 @@
     "start": "node index.js",
     "dev": "nodemon index.js",
     "seed": "node src/utils/seeds/seed.js",
+    "fotos": "node src/utils/seeds/fotos.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
