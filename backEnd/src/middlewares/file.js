@@ -12,9 +12,14 @@ cloudinary.config({
 
 const storage = new CloudinaryStorage({
   cloudinary,
-  params: {
+    params: {
     folder: "portal-inmobiliario",
     allowed_formats: ["jpg", "jpeg", "png", "webp"],
+    transformation: [
+      { angle: "exif" },
+      { width: 1200, height: 900, crop: "fill", gravity: "auto" },
+      { quality: "auto" },
+    ],
   },
 });
 
