@@ -30,7 +30,7 @@
     height: 48px;
     border-radius: 50%;
     background: $color-primario;
-    color: $color-blanco;
+    color: $color-sobre-primario;
     display: grid;
     place-items: center;
     font-size: 1.3rem;
@@ -38,8 +38,8 @@
   }
 
   &__ahorro {
-    background: #f0fdfa;
-    color: $color-primario-oscuro;
+    background: $color-tinte-primario;
+    color: $color-enlace;
     padding: $espacio-s $espacio-m;
     border-radius: $radio;
     font-size: 0.9rem;
@@ -71,7 +71,7 @@
       resize: vertical;
 
       &:focus {
-        outline: 2px solid $color-primario;
+        outline: 2px solid $color-acento;
         border-color: transparent;
       }
     }

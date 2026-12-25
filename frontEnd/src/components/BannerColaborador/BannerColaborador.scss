@@ -1,8 +1,8 @@
 @use "../../styles/variables" as *;
 
 .banner {
-  background: #fffbeb;
-  border: 1px dashed $color-acento;
+  background: $color-tinte-secundario;
+  border: 1px dashed $color-secundario;
   border-radius: $radio;
   padding: $espacio-m;
   display: flex;
@@ -14,7 +14,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: #b45309;
+    color: $color-acento;
   }
 
   &__cuerpo {
@@ -35,7 +35,7 @@
 
   &__anunciate {
     font-size: 0.8rem;
-    color: #b45309;
+    color: $color-acento;
     font-weight: 600;
     align-self: flex-end;
   }

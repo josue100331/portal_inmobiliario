@@ -1,12 +1,17 @@
-$color-primario: #0f766e;
-$color-primario-oscuro: #115e59;
-$color-acento: #f59e0b;
-$color-texto: #1f2937;
-$color-texto-suave: #6b7280;
-$color-fondo: #f8fafc;
+$color-primario: #86f91a;
+$color-primario-oscuro: #6ee000;
+$color-sobre-primario: #0d1e01;
+$color-enlace: #3a7a06;
+$color-secundario: #6fc1fb;
+$color-acento: #5252fa;
+$color-texto: #0d1e01;
+$color-texto-suave: #55634d;
+$color-fondo: #f7fff0;
 $color-blanco: #ffffff;
-$color-borde: #e5e7eb;
+$color-borde: #dfe8d6;
 $color-error: #dc2626;
+$color-tinte-primario: #eefcdc;
+$color-tinte-secundario: #eef6ff;
 
 $espacio-xs: 0.25rem;
 $espacio-s: 0.5rem;
@@ -15,6 +20,6 @@ $espacio-l: 2rem;
 $espacio-xl: 3rem;
 
 $radio: 12px;
-$sombra: 0 4px 16px rgba(0, 0, 0, 0.08);
+$sombra: 0 4px 16px rgba(13, 30, 1, 0.08);
 $ancho-maximo: 1200px;
 $movil: 768px;

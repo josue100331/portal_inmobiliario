@@ -32,7 +32,7 @@ function FormularioContacto({ inmueble, propietario }) {
         icon: "success",
         title: "Mensaje enviado",
         text: `${propietario?.nombre || "El propietario"} recibirá tu mensaje y podrá contactarte.`,
-        confirmButtonColor: "#0f766e",
+        confirmButtonColor: "#3a7a06",
       });
       setMensaje("");
     } catch (err) {
@@ -40,7 +40,7 @@ function FormularioContacto({ inmueble, propietario }) {
         icon: "error",
         title: "No se ha podido enviar",
         text: err.message,
-        confirmButtonColor: "#0f766e",
+        confirmButtonColor: "#3a7a06",
       });
     } finally {
       setEnviando(false);

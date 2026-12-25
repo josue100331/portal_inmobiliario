@@ -23,7 +23,7 @@
     color: $color-texto;
 
     span {
-      color: $color-primario;
+      color: $color-enlace;
     }
   }
 
@@ -38,7 +38,7 @@
 
       &:hover,
       &.active {
-        color: $color-primario;
+        color: $color-enlace;
       }
     }
   }

@@ -19,7 +19,7 @@
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 700;
-    color: $color-blanco;
+    color: $color-sobre-primario;
     white-space: nowrap;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
     border: 2px solid $color-blanco;
@@ -29,7 +29,7 @@
     }
 
     &--alquiler {
-      background: $color-acento;
+      background: $color-secundario;
     }
   }
 
@@ -44,7 +44,7 @@
     }
 
     a {
-      color: $color-primario;
+      color: $color-enlace;
       font-weight: 600;
     }
   }

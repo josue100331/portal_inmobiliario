@@ -6,7 +6,7 @@
   gap: $espacio-l;
 
   &__volver {
-    color: $color-primario;
+    color: $color-enlace;
     font-weight: 600;
   }
 
@@ -25,6 +25,7 @@
     border-radius: $radio;
     overflow: hidden;
     aspect-ratio: 16 / 9;
+    max-height: 500px;
     background: $color-borde;
 
     img {
@@ -41,14 +42,14 @@
     padding: 0.3rem 0.9rem;
     border-radius: 999px;
     font-weight: 700;
-    color: $color-blanco;
+    color: $color-sobre-primario;
 
     &--venta {
       background: $color-primario;
     }
 
     &--alquiler {
-      background: $color-acento;
+      background: $color-secundario;
     }
   }
 
@@ -72,7 +73,7 @@
   &__precio {
     font-size: 2rem;
     font-weight: 800;
-    color: $color-primario;
+    color: $color-enlace;
   }
 
   &__direccion {

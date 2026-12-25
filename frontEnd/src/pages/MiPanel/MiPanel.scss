@@ -38,7 +38,7 @@
       margin-bottom: -2px;
 
       &.activo {
-        color: $color-primario;
+        color: $color-enlace;
         border-bottom-color: $color-primario;
       }
     }
@@ -128,7 +128,7 @@
     color: $color-texto-suave;
 
     a {
-      color: $color-primario;
+      color: $color-enlace;
       font-weight: 600;
     }
   }
@@ -145,7 +145,7 @@
     flex-wrap: wrap;
 
     a {
-      color: $color-primario;
+      color: $color-enlace;
       font-weight: 600;
     }
   }

@@ -40,7 +40,7 @@
       background: $color-blanco;
 
       &:focus {
-        outline: 2px solid $color-primario;
+        outline: 2px solid $color-acento;
         border-color: transparent;
       }
     }
@@ -55,8 +55,8 @@
   }
 
   &__demo {
-    background: #f0fdfa;
-    color: $color-primario-oscuro;
+    background: $color-tinte-primario;
+    color: $color-enlace;
     padding: $espacio-s $espacio-m;
     border-radius: $radio;
     font-size: 0.85rem;
@@ -67,7 +67,7 @@
     color: $color-texto-suave;
 
     a {
-      color: $color-primario;
+      color: $color-enlace;
       font-weight: 600;
     }
   }

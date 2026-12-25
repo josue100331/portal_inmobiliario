@@ -45,7 +45,7 @@ function EditarInmueble() {
     await Swal.fire({
       icon: "success",
       title: "Cambios guardados",
-      confirmButtonColor: "#0f766e",
+      confirmButtonColor: "#3a7a06",
     });
 
     navigate(`/inmuebles/${id}`);

@@ -20,7 +20,7 @@ function Publicar() {
       icon: "success",
       title: "¡Anuncio publicado!",
       text: "Tu inmueble ya es visible para todo el mundo. Sin comisiones.",
-      confirmButtonColor: "#0f766e",
+      confirmButtonColor: "#3a7a06",
     });
 
     navigate(`/inmuebles/${nuevoInmueble._id}`);

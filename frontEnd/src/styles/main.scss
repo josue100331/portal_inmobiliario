@@ -43,7 +43,7 @@ h1 {
 
   &--primario {
     background: $color-primario;
-    color: $color-blanco;
+    color: $color-sobre-primario;
 
     &:hover {
       background: $color-primario-oscuro;
@@ -52,8 +52,8 @@ h1 {
 
   &--secundario {
     background: $color-blanco;
-    color: $color-primario;
-    border: 2px solid $color-primario;
+    color: $color-enlace;
+    border: 2px solid $color-enlace;
   }
 
   &--peligro {

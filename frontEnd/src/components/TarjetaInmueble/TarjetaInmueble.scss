@@ -34,14 +34,14 @@
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 700;
-    color: $color-blanco;
+    color: $color-sobre-primario;
 
     &--venta {
       background: $color-primario;
     }
 
     &--alquiler {
-      background: $color-acento;
+      background: $color-secundario;
     }
   }
 
